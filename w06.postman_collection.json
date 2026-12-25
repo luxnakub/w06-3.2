@@ -1,0 +1,81 @@
+{
+  "info": {
+    "_postman_id": "5b0f1c1e-8f0a-4a7e-9c55-0a6b0d2f0606",
+    "name": "w06 API ระบบใบลานักศึกษา",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1 POST บันทึกใบลา",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": \"6714421004\",\n  \"student_name\": \"ปิติ ชูใจ\",\n  \"faculty\": \"คณะวิทยาศาสตร์และเทคโนโลยี\",\n  \"major\": \"เทคโนโลยีสารสนเทศ\",\n  \"year_level\": 3,\n  \"leave_type\": \"ลาป่วย\",\n  \"course_code\": \"9024999\",\n  \"course_name\": \"การพัฒนาเว็บแอปพลิเคชัน\",\n  \"teacher_name\": \"อ.สมศักดิ์ รักเรียน\",\n  \"reason\": \"ปวดท้องรุนแรง ไปพบแพทย์ที่โรงพยาบาล\",\n  \"start_date\": \"2026-12-29\",\n  \"end_date\": \"2026-12-29\",\n  \"contact_phone\": \"0874445566\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/leave-requests",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "leave-requests"
+          ]
+        }
+      }
+    },
+    {
+      "name": "2 GET ใบลาทั้งหมด",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/leave-requests",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "leave-requests"
+          ]
+        }
+      }
+    },
+    {
+      "name": "3 GET ใบลาตาม id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/leave-requests/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "leave-requests",
+            "1"
+          ]
+        }
+      }
+    }
+  ]
+}
